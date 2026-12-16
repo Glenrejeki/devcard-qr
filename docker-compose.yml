@@ -1,0 +1,20 @@
+services:
+  devcard-qr:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: devcard-qr:latest
+    container_name: devcard-qr
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      STATIC_DIR: "/app/static"
+      DB_PATH: "/app/data/devcard.db"
+      APP_VERSION: "1.0.0"
+    volumes:
+      - devcard-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  devcard-data:

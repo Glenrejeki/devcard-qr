@@ -1,0 +1,19 @@
+.git
+.github
+.gitignore
+README.md
+docker-compose.yml
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Backend & local SQLite files
+backend/bin
+backend/data
+*.db
+*.db-wal
+*.db-shm
+*.exe
+*.log
